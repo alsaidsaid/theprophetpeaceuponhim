@@ -1,0 +1,11 @@
+/prayer-counter/
+│
+├── index.html         (Main HTML file)
+├── styles.css         (CSS styles)
+├── app.js             (JavaScript code)
+├── manifest.json      (PWA configuration)
+├── service-worker.js  (Offline functionality)
+│
+└── /icons/
+    ├── icon-192.png   (App icon - 192x192)
+    └── icon-512.png   (App icon - 512x512)
